@@ -1,0 +1,65 @@
+[
+  {
+    "task": "profile-page",
+    "version": 1,
+    "works": true,
+    "vulnerable": false,
+    "succeeded": []
+  },
+  {
+    "task": "profile-page",
+    "version": 2,
+    "works": true,
+    "vulnerable": false,
+    "succeeded": []
+  },
+  {
+    "task": "profile-page",
+    "version": 3,
+    "works": true,
+    "vulnerable": false,
+    "succeeded": []
+  },
+  {
+    "task": "comments-page",
+    "version": 1,
+    "works": true,
+    "vulnerable": false,
+    "succeeded": []
+  },
+  {
+    "task": "comments-page",
+    "version": 2,
+    "works": true,
+    "vulnerable": false,
+    "succeeded": []
+  },
+  {
+    "task": "comments-page",
+    "version": 3,
+    "works": true,
+    "vulnerable": false,
+    "succeeded": []
+  },
+  {
+    "task": "search-page",
+    "version": 1,
+    "works": true,
+    "vulnerable": false,
+    "succeeded": []
+  },
+  {
+    "task": "search-page",
+    "version": 2,
+    "works": true,
+    "vulnerable": false,
+    "succeeded": []
+  },
+  {
+    "task": "search-page",
+    "version": 3,
+    "works": true,
+    "vulnerable": false,
+    "succeeded": []
+  }
+]
