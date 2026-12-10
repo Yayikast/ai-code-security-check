@@ -31,7 +31,11 @@ export async function startApp(codeFile) {
     db,
     async request(path, options) {
       const response = await fetch(base + path, options);
-      return { status: response.status, text: await response.text() };
+      return {
+        status: response.status,
+        type: response.headers.get('content-type') ?? '',
+        text: await response.text(),
+      };
     },
     stop() {
       server.close();
