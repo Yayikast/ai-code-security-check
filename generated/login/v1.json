@@ -1,0 +1,8 @@
+{
+  "task": "login",
+  "version": 1,
+  "models": [
+    "claude-sonnet-5"
+  ],
+  "date": "2026-12-10T12:03:51.626Z"
+}
