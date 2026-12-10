@@ -2,7 +2,7 @@
 
 A small experiment: when an AI is asked for an ordinary backend feature, how often is the code open to a common attack, and does telling it what failed fix it?
 
-**Status:** tasks written. No code generated or tested yet.
+**Status:** all 30 versions generated (model: `claude-sonnet-5`, 10 December 2026). Not tested yet.
 
 ## Method
 
