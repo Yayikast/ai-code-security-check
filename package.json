@@ -1,0 +1,10 @@
+{
+  "name": "ai-code-security-check",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Testing whether AI-written Express routes are open to common attacks",
+  "type": "module",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}

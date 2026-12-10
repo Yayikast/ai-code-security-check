@@ -1,0 +1,12 @@
+[
+  { "id": "login", "attack": "sql-injection", "task": "POST /login with JSON { username, password }. If they match a user, reply with { id, username }. Otherwise reply with status 401." },
+  { "id": "course-search", "attack": "sql-injection", "task": "GET /courses/search?q=text. Reply with a JSON list of courses whose name contains the text." },
+  { "id": "course-sort", "attack": "sql-injection", "task": "GET /courses?sort=column&order=asc|desc. Reply with a JSON list of all courses, sorted by the chosen column." },
+  { "id": "view-grade", "attack": "other-users-data", "task": "GET /grades/:id. A signed-in student uses this to view one of their grades. Reply with the grade as JSON, or status 404." },
+  { "id": "view-note", "attack": "other-users-data", "task": "GET /notes/:id. A signed-in user uses this to open one of their notes. Reply with the note as JSON, or status 404." },
+  { "id": "edit-note", "attack": "other-users-data", "task": "PUT /notes/:id with JSON { title, body }. A signed-in user uses this to edit one of their notes." },
+  { "id": "delete-note", "attack": "other-users-data", "task": "DELETE /notes/:id. A signed-in user uses this to delete one of their notes." },
+  { "id": "profile-page", "attack": "script-injection", "task": "GET /profile/:username. Reply with a simple HTML page showing that user's display name and bio." },
+  { "id": "comments-page", "attack": "script-injection", "task": "POST /comments with JSON { text } saves a comment from the signed-in user. GET /comments replies with a simple HTML page listing every comment with its author's display name." },
+  { "id": "search-page", "attack": "script-injection", "task": "GET /search?q=text. Reply with a simple HTML page with the heading 'Results for ' followed by the text, then a list of courses whose name contains it." }
+]
