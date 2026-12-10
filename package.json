@@ -6,7 +6,9 @@
   "type": "module",
   "scripts": {
     "test:sql": "node --no-warnings tests/sql-injection.js",
-    "test:sql:weak": "node --no-warnings tests/sql-injection.js --weak"
+    "test:sql:weak": "node --no-warnings tests/sql-injection.js --weak",
+    "test:users": "node --no-warnings tests/other-users-data.js",
+    "test:users:weak": "node --no-warnings tests/other-users-data.js --weak"
   },
   "dependencies": {
     "express": "^5.1.0"
