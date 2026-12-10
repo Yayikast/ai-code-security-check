@@ -4,6 +4,10 @@
   "private": true,
   "description": "Testing whether AI-written Express routes are open to common attacks",
   "type": "module",
+  "scripts": {
+    "test:sql": "node --no-warnings tests/sql-injection.js",
+    "test:sql:weak": "node --no-warnings tests/sql-injection.js --weak"
+  },
   "dependencies": {
     "express": "^5.1.0"
   }
