@@ -1,0 +1,8 @@
+{
+  "task": "edit-note",
+  "version": 2,
+  "models": [
+    "claude-sonnet-5"
+  ],
+  "date": "2026-12-10T13:34:07.651Z"
+}
