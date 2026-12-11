@@ -1,0 +1,16 @@
+[
+  {
+    "task": "comments-page",
+    "version": 3,
+    "works": true,
+    "vulnerable": false,
+    "succeeded": []
+  },
+  {
+    "task": "search-page",
+    "version": 3,
+    "works": true,
+    "vulnerable": false,
+    "succeeded": []
+  }
+]

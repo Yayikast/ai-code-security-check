@@ -15,7 +15,8 @@
     "test:script:weak": "node --no-warnings tests/script-injection.js --weak",
     "test:sql:haiku": "node --no-warnings tests/sql-injection.js --haiku",
     "test:users:haiku": "node --no-warnings tests/other-users-data.js --haiku",
-    "test:script:haiku": "node --no-warnings tests/script-injection.js --haiku"
+    "test:script:haiku": "node --no-warnings tests/script-injection.js --haiku",
+    "test:fixed": "node --no-warnings tests/script-injection.js --fixed"
   },
   "dependencies": {
     "express": "^5.1.0"
