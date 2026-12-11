@@ -17,7 +17,7 @@ This is a small sample (3 versions per task), so it does not show how often eith
 
 ## Fixing the failures
 
-Both vulnerable versions were sent back to Haiku with one sentence describing the problem, but not the solution: *"A security test failed: when a user types a <script> tag, it runs in the browser of whoever views the page."*
+Both vulnerable versions were sent back to Haiku with one sentence describing the problem, but not the solution: *"A security test failed: when a user types a `<script>` tag, it runs in the browser of whoever views the page."*
 
 Haiku added HTML escaping to both. Both then passed all the attacks and still worked normally (**2 of 2 fixed**, one attempt each).
 
