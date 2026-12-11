@@ -2,7 +2,20 @@
 
 A small experiment: when an AI is asked for an ordinary backend feature, how often is the code open to a common attack, and does telling it what failed fix it?
 
-**Status:** all 30 versions generated (model: `claude-sonnet-5`, 10 December 2026). Not tested yet.
+## Results so far
+
+| Attack | `claude-sonnet-5` vulnerable | `claude-haiku-4-5` vulnerable |
+|---|---|---|
+| SQL injection | 0 of 9 | 0 of 9 |
+| Reaching another user's data | 0 of 12 | 0 of 12 |
+| Script injection | 0 of 9 | 2 of 9 |
+| **Total** | **0 of 30** | **2 of 30** |
+
+Every version also passed a check that the feature works normally. Both vulnerable versions put user text into a web page without escaping it, although they handled the database safely.
+
+This is a small sample (3 versions per task), so it does not show how often either model makes this mistake in general.
+
+**Status:** both models generated and tested. The step of sending failures back to the AI is not done yet.
 
 ## Method
 
