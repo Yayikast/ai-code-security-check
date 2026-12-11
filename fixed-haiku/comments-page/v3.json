@@ -1,0 +1,9 @@
+{
+  "task": "comments-page",
+  "version": 3,
+  "feedback": "A security test failed: when a user types a <script> tag, it runs in the browser of whoever views the page.",
+  "models": [
+    "claude-haiku-4-5-20251001"
+  ],
+  "date": "2026-12-11T14:55:12.042Z"
+}
