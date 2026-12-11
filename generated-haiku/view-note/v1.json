@@ -1,0 +1,8 @@
+{
+  "task": "view-note",
+  "version": 1,
+  "models": [
+    "claude-haiku-4-5-20251001"
+  ],
+  "date": "2026-12-11T14:45:48.359Z"
+}
