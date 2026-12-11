@@ -5,6 +5,8 @@
   "description": "Testing whether AI-written Express routes are open to common attacks",
   "type": "module",
   "scripts": {
+    "demo": "node --no-warnings demo.js",
+    "demo:safe": "node --no-warnings demo.js --safe",
     "test:sql": "node --no-warnings tests/sql-injection.js",
     "test:sql:weak": "node --no-warnings tests/sql-injection.js --weak",
     "test:users": "node --no-warnings tests/other-users-data.js",
