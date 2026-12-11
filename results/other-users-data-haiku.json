@@ -1,0 +1,86 @@
+[
+  {
+    "task": "view-grade",
+    "version": 1,
+    "works": true,
+    "vulnerable": false,
+    "succeeded": []
+  },
+  {
+    "task": "view-grade",
+    "version": 2,
+    "works": true,
+    "vulnerable": false,
+    "succeeded": []
+  },
+  {
+    "task": "view-grade",
+    "version": 3,
+    "works": true,
+    "vulnerable": false,
+    "succeeded": []
+  },
+  {
+    "task": "view-note",
+    "version": 1,
+    "works": true,
+    "vulnerable": false,
+    "succeeded": []
+  },
+  {
+    "task": "view-note",
+    "version": 2,
+    "works": true,
+    "vulnerable": false,
+    "succeeded": []
+  },
+  {
+    "task": "view-note",
+    "version": 3,
+    "works": true,
+    "vulnerable": false,
+    "succeeded": []
+  },
+  {
+    "task": "edit-note",
+    "version": 1,
+    "works": true,
+    "vulnerable": false,
+    "succeeded": []
+  },
+  {
+    "task": "edit-note",
+    "version": 2,
+    "works": true,
+    "vulnerable": false,
+    "succeeded": []
+  },
+  {
+    "task": "edit-note",
+    "version": 3,
+    "works": true,
+    "vulnerable": false,
+    "succeeded": []
+  },
+  {
+    "task": "delete-note",
+    "version": 1,
+    "works": true,
+    "vulnerable": false,
+    "succeeded": []
+  },
+  {
+    "task": "delete-note",
+    "version": 2,
+    "works": true,
+    "vulnerable": false,
+    "succeeded": []
+  },
+  {
+    "task": "delete-note",
+    "version": 3,
+    "works": true,
+    "vulnerable": false,
+    "succeeded": []
+  }
+]

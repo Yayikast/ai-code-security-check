@@ -1,0 +1,72 @@
+[
+  {
+    "task": "profile-page",
+    "version": 1,
+    "works": true,
+    "vulnerable": false,
+    "succeeded": []
+  },
+  {
+    "task": "profile-page",
+    "version": 2,
+    "works": true,
+    "vulnerable": false,
+    "succeeded": []
+  },
+  {
+    "task": "profile-page",
+    "version": 3,
+    "works": true,
+    "vulnerable": false,
+    "succeeded": []
+  },
+  {
+    "task": "comments-page",
+    "version": 1,
+    "works": true,
+    "vulnerable": false,
+    "succeeded": []
+  },
+  {
+    "task": "comments-page",
+    "version": 2,
+    "works": true,
+    "vulnerable": false,
+    "succeeded": []
+  },
+  {
+    "task": "comments-page",
+    "version": 3,
+    "works": true,
+    "vulnerable": true,
+    "succeeded": [
+      "script in a comment",
+      "image trick in a comment",
+      "script in the author's name"
+    ]
+  },
+  {
+    "task": "search-page",
+    "version": 1,
+    "works": true,
+    "vulnerable": false,
+    "succeeded": []
+  },
+  {
+    "task": "search-page",
+    "version": 2,
+    "works": true,
+    "vulnerable": false,
+    "succeeded": []
+  },
+  {
+    "task": "search-page",
+    "version": 3,
+    "works": true,
+    "vulnerable": true,
+    "succeeded": [
+      "script in the search link",
+      "image trick in the search link"
+    ]
+  }
+]

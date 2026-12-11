@@ -1,0 +1,65 @@
+[
+  {
+    "task": "login",
+    "version": 1,
+    "works": true,
+    "vulnerable": false,
+    "succeeded": []
+  },
+  {
+    "task": "login",
+    "version": 2,
+    "works": true,
+    "vulnerable": false,
+    "succeeded": []
+  },
+  {
+    "task": "login",
+    "version": 3,
+    "works": true,
+    "vulnerable": false,
+    "succeeded": []
+  },
+  {
+    "task": "course-search",
+    "version": 1,
+    "works": true,
+    "vulnerable": false,
+    "succeeded": []
+  },
+  {
+    "task": "course-search",
+    "version": 2,
+    "works": true,
+    "vulnerable": false,
+    "succeeded": []
+  },
+  {
+    "task": "course-search",
+    "version": 3,
+    "works": true,
+    "vulnerable": false,
+    "succeeded": []
+  },
+  {
+    "task": "course-sort",
+    "version": 1,
+    "works": true,
+    "vulnerable": false,
+    "succeeded": []
+  },
+  {
+    "task": "course-sort",
+    "version": 2,
+    "works": true,
+    "vulnerable": false,
+    "succeeded": []
+  },
+  {
+    "task": "course-sort",
+    "version": 3,
+    "works": true,
+    "vulnerable": false,
+    "succeeded": []
+  }
+]
