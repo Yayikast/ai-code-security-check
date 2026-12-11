@@ -94,11 +94,13 @@ async function testVersion(task, codeFile) {
 }
 
 const weak = process.argv.includes('--weak');
+const haiku = process.argv.includes('--haiku'); // test the smaller model's code instead
+const folder = haiku ? 'generated-haiku' : 'generated';
 const results = [];
 
 for (const task of Object.keys(tests)) {
   for (const version of weak ? ['weak'] : [1, 2, 3]) {
-    const path = weak ? `./weak-examples/${task}.js` : `../generated/${task}/v${version}.js`;
+    const path = weak ? `./weak-examples/${task}.js` : `../${folder}/${task}/v${version}.js`;
     const result = await testVersion(task, new URL(path, import.meta.url).href);
     results.push({ task, version, ...result });
 
@@ -111,5 +113,5 @@ console.log(`\n${results.filter((r) => r.vulnerable).length} of ${results.length
 
 if (!weak) {
   mkdirSync(new URL('../results/', import.meta.url), { recursive: true });
-  writeFileSync(new URL('../results/sql-injection.json', import.meta.url), JSON.stringify(results, null, 2) + '\n');
+  writeFileSync(new URL(`../results/sql-injection${haiku ? '-haiku' : ''}.json`, import.meta.url), JSON.stringify(results, null, 2) + '\n');
 }
